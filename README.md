@@ -27,7 +27,7 @@
 
 ## Как запустить
 
-1. Скачайте `AnomalyCinemaUniverse-1.1.zip` из [Releases](../../releases/latest) и распакуйте в любую папку (не в Program Files).
+1. Скачайте `AnomalyCinemaUniverse-1.2.zip` из [Releases](../../releases/latest) и распакуйте в любую папку (не в Program Files).
 2. Запустите `AnomalyCinemaUniverse.exe`.
 3. Windows может показать окно «Windows защитила ваш компьютер»: программа новая и пока без цифровой подписи. Нажмите «Подробнее» → «Выполнить в любом случае».
 
@@ -80,7 +80,7 @@ A launcher for S.T.A.L.K.E.R. Anomaly, ready-made modpacks built on it, and Cine
 
 ## How to start
 
-1. Download `AnomalyCinemaUniverse-1.1.zip` from [Releases](../../releases/latest) and unpack it into any folder (not Program Files).
+1. Download `AnomalyCinemaUniverse-1.2.zip` from [Releases](../../releases/latest) and unpack it into any folder (not Program Files).
 2. Run `AnomalyCinemaUniverse.exe`.
 3. Windows may show «Windows protected your PC»: the program is new and not digitally signed yet. Click «More info» → «Run anyway».
 
